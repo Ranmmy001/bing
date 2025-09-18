@@ -1,0 +1,15 @@
+name: Test pipeline
+on:
+  push:
+    branches:
+      main:
+jobs:
+  greetings:
+    runs-on: ubuntu-latest
+    steps:
+      - name: greet users
+        run: |
+          echo "Welcome to the bing"
+          echo " ....................."
+          echo "first bing in class ..."
+          echo " ........................"
