@@ -9,7 +9,7 @@ jobs:
     steps:
       - name: greet users
         run: |
-          echo "Welcome to the work flow"
-          echo " .................."
-          echo "first workflow in class"
-          ech " .................."
+          echo "Welcome to the worklow"
+          echo " .....................
+          echo "first workflow in class ..."
+          echo " ........................"
