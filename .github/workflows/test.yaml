@@ -10,6 +10,6 @@ jobs:
       - name: greet users
         run: |
           echo "Welcome to the worklow"
-          echo " .....................
+          echo " ....................."
           echo "first workflow in class ..."
           echo " ........................"
